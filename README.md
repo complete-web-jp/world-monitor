@@ -4,12 +4,12 @@
 
 | ページ | URL |
 |---|---|
-| らぐろぐ（アプリのプレビュー） | https://complete-web-jp.github.io/world-monitor/ |
+| FACET（アプリのプレビュー） | https://complete-web-jp.github.io/world-monitor/ |
 | world monitor | https://complete-web-jp.github.io/world-monitor/world_monitor.html |
 
-## らぐろぐについて
+## FACETについて
 
-株式会社COMPLETEのスマホアプリ「らぐろぐ」の Web 版ビルドです。動作の確認用で、
+株式会社completeのスマホアプリ「FACET」の Web 版ビルドです。動作の確認用で、
 App Store 版とは別物です。
 
 - 記録はブラウザの中だけに保存され、外部へは送信されません
